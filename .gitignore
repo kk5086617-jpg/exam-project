@@ -1,0 +1,7 @@
+npx gitignore node
+npx gitignore firebase
+
+
+node_modules/
+public/
+.env
